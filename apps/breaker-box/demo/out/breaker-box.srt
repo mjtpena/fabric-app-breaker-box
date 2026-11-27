@@ -1,0 +1,63 @@
+1
+00:00:03,210 --> 00:00:09,262
+The marquee party trips the breaker at 20:50 because the caterer’s urn,
+
+2
+00:00:09,262 --> 00:00:14,120
+the DJ, and 300 metres of fairy lights share one circuit.
+
+3
+00:00:15,048 --> 00:00:20,433
+Breaker Box opens the metal distribution board: three busbars across the top,
+
+4
+00:00:20,433 --> 00:00:26,588
+nine DIN-rail breakers below, with live 80-percent load meters and voltage-drop needles.
+
+5
+00:00:27,395 --> 00:00:30,739
+Switch to the Voltage drop lens to spot the
+
+6
+00:00:30,739 --> 00:00:35,405
+40-metre 1.5 mm² fairy-light run failing above five percent.
+
+7
+00:00:36,216 --> 00:00:39,830
+Focus the Catering Hot circuit from the Today panel —
+
+8
+00:00:39,830 --> 00:00:42,966
+it sits at 94 percent of its continuous limit.
+
+9
+00:00:43,771 --> 00:00:48,357
+Run the Kettle test: drop a 2.4 kilowatt urn onto C1 and
+
+10
+00:00:48,357 --> 00:00:53,271
+watch the breaker flip to TRIPPED and the pilot lamp go out.
+
+11
+00:00:54,076 --> 00:00:57,365
+Switch to the List view — the exact same tripped
+
+12
+00:00:57,365 --> 00:01:01,476
+breaker and headroom numbers appear in the accessible table.
+
+13
+00:01:02,278 --> 00:01:06,328
+Open Rewire to apply the greedy phase-balance moves and
+
+14
+00:01:06,328 --> 00:01:10,158
+bring L1, L2, and L3 under twenty percent imbalance.
+
+15
+00:01:10,970 --> 00:01:15,018
+Finally, Hire list sizes the silenced generator with 25
+
+16
+00:01:15,018 --> 00:01:19,950
+percent headroom and upgrades any failing cable runs automatically.
